@@ -66,7 +66,7 @@ ___________________________________
 Active=true  
 Name=PyRenamer  
 Comment=Open PyRenamer here  
-Exec=Exec=python3 /home/user/miniconda3/pyRenamer/pyrenamer/pyrenamer.py -r / -a %F  
+Exec=python3 /home/user/miniconda3/pyRenamer/pyrenamer/pyrenamer.py -r / -a %F  
 Icon-Name=pyrenamer  
 Selection=Any  
 Extensions=dir;  
